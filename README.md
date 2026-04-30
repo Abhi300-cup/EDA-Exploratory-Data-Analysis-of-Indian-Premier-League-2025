@@ -1,0 +1,2 @@
+# EDA-Exploratory-Data-Analysis-of-Indian-Premier-League-2025
+EDA (Exploratory Data Analysis) of Indian Premier League (IPL)  This project focuses on performing Exploratory Data Analysis (EDA) on the Indian Premier League (IPL) dataset to uncover meaningful insights about team performance, player statistics, and match outcomes. The IPL is one of the most popular T20 cricket leagues, featuring teams 
